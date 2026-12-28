@@ -242,6 +242,7 @@
   .ships{display:grid;gap:22px}
   .ship{border:1px solid var(--rule);background:#fffdf8;border-radius:6px;padding:20px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:26px;align-items:start}
   .ship-link{display:inline-block;text-decoration:none;border-bottom:1px solid var(--brass);padding-bottom:2px}
+  .ship .ship-state{font-size:.86rem;color:var(--ink-2);border-left:0;margin-top:10px}
   .shots{list-style:none;font-size:.86rem}
   .shots li{padding:4px 0}
   .stage{position:relative;aspect-ratio:8/5;border:1px solid var(--rule);border-radius:4px;overflow:hidden;background:var(--paper-2)}
@@ -354,8 +355,8 @@
   <div class="page row">
     <div class="rail"><span class="num">02</span><span class="lbl">Shipped</span></div>
     <div>
-      <h2 class="rv">Finished, tested, and open to read.</h2>
-      <p class="rv lead-p">Three tools that came out of problems I kept meeting at work. The code and tests for each one are public.</p>
+      <h2 class="rv">Things I’ve built, and how they work.</h2>
+      <p class="rv lead-p">Most of these came out of problems I kept meeting at work. Two are still growing, so they say what works today and what comes next. The last one is just for fun. All the code is public.</p>
       <!--
         ADDING A PICTURE OR VIDEO
         1. Put the file in media/<project>/  (videos: .mp4 or .webm, pictures: .jpg, .png or .webp, ideally 1200 x 750)
@@ -363,6 +364,20 @@
         The first line shows first. For a video, a .jpg with the same name is used as its cover, so scan.mp4 uses scan.jpg.
       -->
       <div class="ships">
+          <article class="ship rv">
+            <ul class="shots">
+              <li><a href="media/ai-answer-tester/run.mp4">Testing a hotel chatbot</a></li>
+            </ul>
+            <div class="ship-text">
+            <span class="ship-cat">AI · Quality testing</span>
+            <h3>AI Answer Tester</h3>
+            <p>Checks a chatbot’s replies against the company’s written rules, and every failure names the rule that was broken. The sample bot works for a made-up hotel and has planted mistakes, like waiving a fee when a guest pushes.</p>
+              <p class="ship-state"><b>Works today:</b> 13 rules, 30 test questions, saved results. <b>Next:</b> an AI grader, checked against human grades.</p>
+            <span class="ship-meta">Python · YAML · SQLite · pytest</span>
+            <a class="ship-link" href="https://github.com/PakshalShah30/ai-answer-tester" target="_blank" rel="noopener">View repository ↗</a>
+            </div>
+          </article>
+
           <article class="ship rv">
             <ul class="shots">
               <li><a href="media/flowlint/scan.mp4">Scanning a folder of Flows</a></li>
@@ -401,6 +416,33 @@
             <p>Integration SLA monitoring as a system instead of a spreadsheet: scheduled probes into SQLite, rolling uptime and p95 latency against contractual thresholds, breach alerts with a cooldown, and a dashboard that shows which integration is failing and by how much.</p>
             <span class="ship-meta">FastAPI · SQLite · Chart.js · pytest</span>
             <a class="ship-link" href="https://github.com/PakshalShah30/sla-sentinel" target="_blank" rel="noopener">View repository ↗</a>
+            </div>
+          </article>
+
+          <article class="ship rv">
+            <ul class="shots">
+              <li><a href="media/trowel/detect.mp4">Finding unused automation</a></li>
+            </ul>
+            <div class="ship-text">
+            <span class="ship-cat">Salesforce · Dependency mapping</span>
+            <h3>Trowel</h3>
+            <p>Maps how the pieces of a Salesforce org depend on each other, finds automation nothing uses, and shows what would break if you deleted a field.</p>
+              <p class="ship-state"><b>Works today:</b> the map, two checks, impact lookups and search. <b>Next:</b> the AI agent and a written report.</p>
+            <span class="ship-meta">Python · SQLite · networkx · pytest</span>
+            <a class="ship-link" href="https://github.com/PakshalShah30/trowel-for-salesforce" target="_blank" rel="noopener">View repository ↗</a>
+            </div>
+          </article>
+
+          <article class="ship rv">
+            <ul class="shots">
+              <li><a href="media/gravity-ball/play.mp4">A round of play</a></li>
+            </ul>
+            <div class="ship-text">
+            <span class="ship-cat">Just for fun · Browser game</span>
+            <h3>Gravity Ball</h3>
+            <p>A brick-breaker where the ball has weight and you can flip gravity. It runs in the browser on a computer, or on a phone held sideways, with nothing to install.</p>
+            <span class="ship-meta">JavaScript · Canvas · Web Audio</span>
+            <a class="ship-link" href="gravity-ball/" target="_blank" rel="noopener">Play it ↗</a> &nbsp; <a class="ship-link" href="https://github.com/PakshalShah30/gravity-ball" target="_blank" rel="noopener">View repository ↗</a>
             </div>
           </article>
 
