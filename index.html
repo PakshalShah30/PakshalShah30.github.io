@@ -6,7 +6,7 @@
 <title>Pakshal Shah | Senior Business Analyst · Salesforce · AWS · AI</title>
 <meta name="description" content="Pakshal Shah is a Senior Business Analyst in Plano, TX working at solution-architecture scope: Salesforce platform engineering, AWS and API integration, and applied AI for enterprise SaaS. 7x Salesforce certified plus AWS, with 5+ years across hospitality and financial services.">
 <meta property="og:title" content="Pakshal Shah | Senior Business Analyst">
-<meta property="og:description" content="Salesforce · APIs · Applied AI. Case studies, projects and experience.">
+<meta property="og:description" content="Salesforce · APIs · Applied AI. Projects and experience.">
 <meta property="og:url" content="https://pakshalshah.com">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://pakshalshah.com/og.png">
@@ -177,16 +177,6 @@
   .colophon{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;color:var(--ink-2);line-height:1.8}
   .colophon a{color:var(--ink-2);text-decoration:none}
 
-  /* Case studies */
-  .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .case{display:block;text-decoration:none;color:inherit;border:1px solid var(--rule);background:#fffdf8;border-radius:6px;padding:24px 22px 20px;position:relative;transition:border-color .2s,transform .2s}
-  .case:hover{border-color:var(--green);transform:translateY(-2px)}
-  .case .n{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);display:block;margin-bottom:12px}
-  .case h3{font-family:var(--serif);font-weight:500;font-size:1.22rem;line-height:1.25;margin-bottom:10px;font-variation-settings:'opsz' 144}
-  .case p{font-size:.92rem;color:var(--ink-2);margin-bottom:16px}
-  .case .m{font-family:var(--mono);font-size:.7rem;color:var(--green);letter-spacing:.04em}
-  .case .go{position:absolute;right:18px;bottom:16px;color:var(--brass);font-size:1.05rem}
-  @media(max-width:860px){.cases{grid-template-columns:1fr}}
 
   .awards{margin-top:34px;border-top:1px solid var(--rule);padding-top:20px}
   .awards h4{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#a87a24;font-weight:500;margin-bottom:14px}
@@ -276,18 +266,13 @@
   @media(max-width:860px){.ship{grid-template-columns:minmax(0,1fr);padding:14px;gap:12px}.ship-text{padding:0 4px 6px}}
   @media(prefers-reduced-motion:reduce){.stage>img,.stage>video{transition:none}.viewer[open]{animation:none}}
 
-  /* Cards */
-  .case{transition:border-color .3s ease,transform .35s cubic-bezier(.3,.7,.2,1),box-shadow .35s ease}
-  .case:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,42,68,.08)}
-  .case .go{transition:transform .35s cubic-bezier(.3,.7,.2,1)}
-  .case:hover .go{transform:translateX(5px)}
+  /* Buttons and reveals */
   .btn{transition:background-color .25s ease,border-color .25s ease,color .25s ease}
   .rv{transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
   @media(prefers-reduced-motion:reduce){
     @view-transition{navigation:none}
     html{scroll-behavior:auto}
-    .rv,.js .fold,.case,.case .go,.js h1.on .u::after{transition:none}
-    .case:hover,.case:hover .go{transform:none}
+    .rv,.js .fold,.js h1.on .u::after{transition:none}
   }
   @media print{.js .fold{display:block;visibility:visible;opacity:1}.more{display:none}.rv{opacity:1;transform:none}}
 </style>
@@ -304,7 +289,6 @@
     </a>
     <div class="links">
       <a href="#about">About</a>
-      <a href="#work">Case studies</a>
       <a href="#projects">Shipped</a>
       <a href="#experience">Experience</a>
       <a href="#capabilities">Capabilities</a>
@@ -321,7 +305,7 @@
       <h1 class="rv">Turning enterprise requirements into <span class="u">systems that ship</span>, integrate cleanly, and prove their value.</h1>
       <p class="lede rv">Senior Business Analyst at HotelKey, working at the scope of a solution architect. Five-plus years across hospitality SaaS, automotive, and financial services, sitting where enterprise clients, product, and engineering meet: running discovery, designing the Salesforce, AWS, and API integrations that follow, testing them to certification, and increasingly wiring GenAI into the delivery itself.</p>
       <div class="hero-actions rv">
-        <a class="btn btn-solid" href="#work">See the work</a>
+        <a class="btn btn-solid" href="#projects">See the work</a>
         <a class="btn btn-line" href="Pakshal-Shah-Resume.pdf" download>Download résumé ↓</a>
       </div>
     </div>
@@ -366,39 +350,9 @@
   </div>
 </section>
 
-<section id="work">
-  <div class="page row">
-    <div class="rail"><span class="num">02</span><span class="lbl">Case studies</span></div>
-    <div>
-      <h2 class="rv">Three pieces of work, in detail.</h2>
-      <div class="cases rv">
-        <a class="case" href="work/salesforce-sales-support-platform.html">
-          <span class="n">01 · Salesforce</span>
-          <h3>One Sales &amp; Support platform for a thousand hotels</h3>
-          <p>Nine-plus brands on a single org: brand as a data dimension, declarative-first automation, Einstein where it changed a decision.</p>
-          <span class="m">+20% conversion · 70%+ FCR</span><span class="go">→</span>
-        </a>
-        <a class="case" href="work/crs-api-certification.html">
-          <span class="n">02 · APIs &amp; integration</span>
-          <h3>Certifying CRS integrations before they ship</h3>
-          <p>Spec-as-contract, Postman collections, written pass/fail certification, SQL audits, and SLA tracking across 10+ mission-critical APIs.</p>
-          <span class="m">30% fewer API support tickets</span><span class="go">→</span>
-        </a>
-        <a class="case" href="work/aws-reservation-data.html">
-          <span class="n">03 · AWS &amp; data</span>
-          <h3>Near-real-time reservation data on AWS</h3>
-          <p>Kinesis, Glue, and Athena for live booking visibility, plus validating a DynamoDB DAX rollout against the SLAs brands actually enforce.</p>
-          <span class="m">Validated · signed off</span><span class="go">→</span>
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-
 <section id="projects">
   <div class="page row">
-    <div class="rail"><span class="num">03</span><span class="lbl">Shipped</span></div>
+    <div class="rail"><span class="num">02</span><span class="lbl">Shipped</span></div>
     <div>
       <h2 class="rv">Finished, tested, and open to read.</h2>
       <p class="rv lead-p">Three tools that came out of problems I kept meeting at work. The code and tests for each one are public.</p>
@@ -457,7 +411,7 @@
 
 <section id="experience">
   <div class="page row">
-    <div class="rail"><span class="num">04</span><span class="lbl">Experience</span></div>
+    <div class="rail"><span class="num">03</span><span class="lbl">Experience</span></div>
     <div class="xp">
 
       <div class="job rv">
@@ -543,7 +497,7 @@
 
 <section id="capabilities">
   <div class="page row">
-    <div class="rail"><span class="num">05</span><span class="lbl">Capabilities</span></div>
+    <div class="rail"><span class="num">04</span><span class="lbl">Capabilities</span></div>
     <div>
       <h2 class="rv">What I bring to a room.</h2>
       <div class="matrix rv">
@@ -560,7 +514,7 @@
 
 <section id="credentials">
   <div class="page row">
-    <div class="rail"><span class="num">06</span><span class="lbl">Credentials</span></div>
+    <div class="rail"><span class="num">05</span><span class="lbl">Credentials</span></div>
     <div>
       <h2 class="rv">Verified, not self-declared.</h2>
       <div class="creds rv">
@@ -593,7 +547,7 @@
 
 <section id="contact" class="contact">
   <div class="page row">
-    <div class="rail"><span class="num">07</span><span class="lbl">Contact</span></div>
+    <div class="rail"><span class="num">06</span><span class="lbl">Contact</span></div>
     <div>
       <h2 class="rv">If you need someone who writes the spec and can defend the architecture.</h2>
       <p class="rv">I read everything that comes in. Fastest replies go to specific questions: a role, a project, an org that needs an honest look.</p>
@@ -645,7 +599,7 @@
   const settle = el => {
     el.classList.add('on');
     if (calm || !el.animate) return;
-    el.querySelectorAll('.case,.cred,.how-item').forEach((c, i) => c.animate(
+    el.querySelectorAll('.cred,.how-item').forEach((c, i) => c.animate(
       [{ opacity: 0, translate: '0 14px' }, { opacity: 1, translate: '0 0' }],
       { duration: 650, delay: i * 80, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'backwards' }));
   };
