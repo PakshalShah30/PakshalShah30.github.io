@@ -6,7 +6,7 @@
 <title>Pakshal Shah | Senior Business Analyst · Salesforce · AWS · AI</title>
 <meta name="description" content="Pakshal Shah is a Senior Business Analyst in Plano, TX working at solution-architecture scope: Salesforce platform engineering, AWS and API integration, and applied AI for enterprise SaaS. 7x Salesforce certified plus AWS, with 5+ years across hospitality and financial services.">
 <meta property="og:title" content="Pakshal Shah | Senior Business Analyst">
-<meta property="og:description" content="Salesforce · APIs · Applied AI. Building Trowel for Salesforce and eleven other things.">
+<meta property="og:description" content="Salesforce · APIs · Applied AI. Case studies, projects and experience.">
 <meta property="og:url" content="https://pakshalshah.com">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://pakshalshah.com/og.png">
@@ -135,47 +135,15 @@
   .job .tools span{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:#a87a24;font-weight:500;margin-right:8px}
   @media(max-width:860px){.job{grid-template-columns:1fr;gap:8px}}
 
-  /* Featured project */
   .lead-p{color:var(--ink-2);font-size:1.06rem;max-width:64ch;margin-bottom:28px}
-  .feat{border:1px solid var(--rule);background:#fffdf8;border-radius:8px;padding:28px 28px 24px}
-  .feat-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap;margin-bottom:12px}
-  .feat-k{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:#a87a24;font-weight:500;display:block;margin-bottom:6px}
-  .feat h3{font-family:var(--serif);font-weight:500;font-size:1.3rem;color:var(--ink)}
-  .feat-repo{font-family:var(--mono);font-size:.74rem;color:var(--green);text-decoration:none;border-bottom:1px solid var(--brass);padding-bottom:2px}
-  .feat-repo:hover{color:var(--brass)}
-  .feat p{color:var(--ink-2);font-size:1rem;max-width:64ch}
-  .feat-stack{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
-  .feat-stack span{font-family:var(--mono);font-size:.71rem;padding:5px 9px;background:var(--paper-2);border-radius:3px;color:var(--ink-2)}
-  .prog{margin-top:26px;padding-top:22px;border-top:1px solid var(--rule)}
-  .prog-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
-  .prog-head span{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
-  .prog-head b{font-family:var(--serif);font-size:1.02rem;font-weight:500;color:var(--green)}
-  .prog-bar{height:5px;background:var(--paper-2);border-radius:3px;overflow:hidden}
-  .prog-bar i{display:block;height:100%;background:var(--brass);border-radius:3px}
-  .prog-list{list-style:none;margin-top:18px}
-  .prog-list li{position:relative;padding:6px 0 6px 26px;font-size:.94rem;color:var(--ink-3)}
-  .prog-list li::before{content:"";position:absolute;left:0;top:13px;width:9px;height:9px;border-radius:50%;border:1.5px solid var(--rule);background:transparent}
-  .prog-list li.done{color:var(--ink-2)}
-  .prog-list li.done::before{background:var(--green);border-color:var(--green)}
-  .prog-list li.now{color:var(--ink);font-weight:500}
-  .prog-list li.now::before{background:var(--brass);border-color:var(--brass);box-shadow:0 0 0 3px rgba(217,164,65,.22)}
 
-  .feat-2{margin-top:22px}
-  .feat p+p{margin-top:12px}
-  .feat p em{font-style:italic;color:var(--ink)}
 
   /* Shipped projects */
-  .shipped{margin-top:32px;border-top:1px solid var(--rule);padding-top:26px}
-  .shipped h4{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#a87a24;font-weight:500;margin-bottom:16px}
-  .ship-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .ship{display:block;text-decoration:none;color:inherit;border:1px solid var(--rule);background:#fffdf8;border-radius:6px;padding:22px 20px 18px;transition:border-color .2s,transform .2s}
-  .ship:hover{border-color:var(--green);transform:translateY(-2px)}
   .ship-cat{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:#8b7355;display:block;margin-bottom:10px}
   .ship h3{font-family:var(--serif);font-weight:500;font-size:1.18rem;color:var(--ink);margin-bottom:9px}
   .ship p{font-size:.92rem;color:var(--ink-2);margin-bottom:14px}
   .ship-meta{font-family:var(--mono);font-size:.68rem;color:var(--ink-3);display:block;margin-bottom:12px;line-height:1.5}
   .ship-link{font-size:.8rem;font-weight:600;color:var(--green);letter-spacing:.02em}
-  @media(max-width:860px){.ship-grid{grid-template-columns:1fr}}
 
   /* Capabilities matrix */
   .matrix{border-top:2px solid var(--ink)}
@@ -237,7 +205,94 @@
   .rv.on{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
   @media print{nav,.hero-actions,.filters,footer{display:none}body{background:#fff}}
+  /* ---------- Refinements ---------- */
+  @view-transition{navigation:auto}
+  html{scroll-padding-top:74px}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:3px}
+  h2{line-height:1.2}
+  .contact h2{line-height:1.12}
+  .bio + .how{margin-top:0}
+
+  /* Reading progress and current section */
+  nav::after{content:"";position:absolute;left:0;bottom:-1px;width:100%;height:2px;background:var(--brass);transform:scaleX(var(--read,0));transform-origin:left}
+  .links a[aria-current]{color:var(--green)}
+  .links a[aria-current]:not(.cta)::after{width:100%}
+
+  /* Menu on small screens */
+  @media(max-width:860px){
+    html{scroll-padding-top:116px}
+    .nav-in{display:block;padding:14px 0 0}
+    .brand{margin:0 24px}
+    .links{gap:24px;overflow-x:auto;padding:4px 24px 0;scrollbar-width:none}
+    .links::-webkit-scrollbar{display:none}
+    .links a:not(.cta){display:block}
+    .links a,.links .cta{flex:none;font-size:.86rem;border:0;padding:12px 0;color:var(--ink-2)}
+    .links .cta:hover{background:none;color:var(--green)}
+    .links a::after,.links .cta::after{display:block;bottom:6px}
+    .links a[aria-current]::after{width:100%}
+    .page{padding:0 24px}
+    header{padding:56px 0}
+    section{padding:64px 0}
+    .contact{padding:72px 0}
+  }
+
+  /* Hero underline draws itself once */
+  .js h1 .u::after{clip-path:inset(-50% 100% -50% 0)}
+  .js h1.on .u::after{clip-path:inset(-50% 0 -50% 0);transition:clip-path 1.1s cubic-bezier(.4,0,.2,1) .45s}
+
+  /* Longer roles open in place */
+  .js .fold{display:grid;grid-template-rows:0fr;visibility:hidden;opacity:0;transition:grid-template-rows .55s cubic-bezier(.3,.7,.2,1),opacity .4s ease,visibility .55s}
+  .js .fold ul{overflow:hidden;min-height:0}
+  .js .fold.open{grid-template-rows:1fr;visibility:visible;opacity:1}
+  .more{font:600 .84rem/1 var(--sans);letter-spacing:.02em;color:var(--green);background:none;border:0;padding:14px 0;cursor:pointer}
+  .more span{border-bottom:1px solid var(--brass);padding-bottom:3px}
+  .more:hover span{border-color:var(--green)}
+
+  /* Shipped work: pictures and clips */
+  .ships{display:grid;gap:22px}
+  .ship{border:1px solid var(--rule);background:#fffdf8;border-radius:6px;padding:20px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:26px;align-items:start}
+  .ship-link{display:inline-block;text-decoration:none;border-bottom:1px solid var(--brass);padding-bottom:2px}
+  .shots{list-style:none;font-size:.86rem}
+  .shots li{padding:4px 0}
+  .stage{position:relative;aspect-ratio:8/5;border:1px solid var(--rule);border-radius:4px;overflow:hidden;background:var(--paper-2)}
+  .stage>img,.stage>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .5s ease}
+  .stage>.show{opacity:1}
+  .stage .open{position:absolute;inset:0;background:none;border:0;cursor:zoom-in}
+  .stage .open:focus-visible{outline-offset:-5px}
+  .shot-bar{display:flex;flex-wrap:wrap;gap:2px 20px;align-items:center;margin-top:6px}
+  .shot-bar button{font:500 .82rem/1.3 var(--sans);color:var(--ink-2);background:none;border:0;padding:12px 0;cursor:pointer}
+  .shot-bar button span{border-bottom:1px solid transparent;padding-bottom:3px;transition:border-color .25s}
+  .shot-bar button:hover span{border-color:var(--rule)}
+  .shot-bar button[aria-pressed=true]{color:var(--green)}
+  .shot-bar button[aria-pressed=true] span{border-color:var(--brass)}
+  .shot-bar .play{margin-left:auto;color:var(--ink-3)}
+  .viewer{width:min(1200px,calc(100vw - 32px));max-width:none;margin:auto;padding:0;border:0;border-radius:6px;background:var(--paper);color:var(--ink);overflow:hidden}
+  .viewer::backdrop{background:rgba(27,32,51,.78)}
+  .viewer[open]{animation:viewer .35s cubic-bezier(.2,.7,.2,1)}
+  @keyframes viewer{from{opacity:0;transform:translateY(12px)}}
+  .viewer img,.viewer video{display:block;width:100%;max-height:calc(100vh - 120px);object-fit:contain;background:var(--paper-2)}
+  .viewer div{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:6px 20px;font-size:.92rem}
+  .viewer button{font:600 .84rem/1 var(--sans);color:var(--green);background:none;border:0;padding:16px 0;cursor:pointer}
+  @media(max-width:860px){.ship{grid-template-columns:minmax(0,1fr);padding:14px;gap:12px}.ship-text{padding:0 4px 6px}}
+  @media(prefers-reduced-motion:reduce){.stage>img,.stage>video{transition:none}.viewer[open]{animation:none}}
+
+  /* Cards */
+  .case{transition:border-color .3s ease,transform .35s cubic-bezier(.3,.7,.2,1),box-shadow .35s ease}
+  .case:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,42,68,.08)}
+  .case .go{transition:transform .35s cubic-bezier(.3,.7,.2,1)}
+  .case:hover .go{transform:translateX(5px)}
+  .btn{transition:background-color .25s ease,border-color .25s ease,color .25s ease}
+  .rv{transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+  @media(prefers-reduced-motion:reduce){
+    @view-transition{navigation:none}
+    html{scroll-behavior:auto}
+    .rv,.js .fold,.case,.case .go,.js h1.on .u::after{transition:none}
+    .case:hover,.case:hover .go{transform:none}
+  }
+  @media print{.js .fold{display:block;visibility:visible;opacity:1}.more{display:none}.rv{opacity:1;transform:none}}
 </style>
+<script>document.documentElement.classList.add("js")</script>
+<noscript><style>.rv{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
@@ -249,9 +304,9 @@
     </a>
     <div class="links">
       <a href="#about">About</a>
-      <a href="#experience">Experience</a>
       <a href="#work">Case studies</a>
-      <a href="#projects">Building</a>
+      <a href="#projects">Shipped</a>
+      <a href="#experience">Experience</a>
       <a href="#capabilities">Capabilities</a>
       <a href="#credentials">Credentials</a>
       <a class="cta" href="#contact">Get in touch</a>
@@ -280,8 +335,7 @@
         <dt>Languages</dt><dd>English · Hindi · Gujarati · French</dd>
         <dt>Impact</dt><dd>+20% lead conversion · 30% fewer API tickets</dd>
         <dt>Brands</dt><dd>Hilton · IHG · BWH Hotels · Daimler AG</dd>
-        <dt>Now</dt><dd>Building Trowel for Salesforce</dd>
-        <dt>Open to</dt><dd>Senior BA · Technical Product Analyst · Solution Architect</dd>
+        <dt>Open to</dt><dd>Technical Product Manager · Technical Program Manager</dd>
       </dl>
     </aside>
   </div>
@@ -300,98 +354,21 @@
           <div class="how-item"><span class="k">01</span><b>Discovery is a contract.</b><p>Definitions get agreed in writing before build, so UAT tests the logic we signed, not opinions.</p></div>
           <div class="how-item"><span class="k">02</span><b>Prove it landed.</b><p>A passing API call isn't a passing integration. I query the tables to confirm the data arrived correctly.</p></div>
           <div class="how-item"><span class="k">03</span><b>Declarative first.</b><p>Flows and configuration before code. Solutions the next admin can read survive the one after that.</p></div>
-          <div class="how-item"><span class="k">04</span><b>Every engagement carries a number.</b><p>If the outcome can't be measured, the work isn't finished. The strip above is the receipt.</p></div>
+          <div class="how-item"><span class="k">04</span><b>Every engagement carries a number.</b><p>If the outcome can't be measured, the work isn't finished.</p></div>
         </div>
       </div>
 
       <div class="now rv">
         <h4>Currently</h4>
-        <p>Building <a href="#projects">Trowel for Salesforce</a>, an AI agent that audits a Salesforce org · studying for Salesforce AI Specialist · shipping one project a week through September.</p>
+        <p>Studying for Salesforce AI Specialist.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<section id="experience">
-  <div class="page row">
-    <div class="rail"><span class="num">02</span><span class="lbl">Experience</span></div>
-    <div class="xp">
-
-      <div class="job rv">
-        <div class="when"><b>2023 to Now</b>Aug 2023 – Present</div>
-        <div>
-          <h3>Senior Business Analyst</h3>
-          <div class="co">HotelKey Inc. · Carrollton, TX · promoted from Business Analyst · solution-architecture scope across CRS, Salesforce, and AWS</div>
-          <ul>
-            <li>Primary analytical liaison and client-facing point of contact for <b>9+ enterprise hotel brands</b> (Hilton, IHG, BWH Hotels) on a hospitality SaaS platform serving 4,000+ properties, leading discovery sessions, managing stakeholder expectations, and owning the requirements lifecycle end to end.</li>
-            <li>Translated client and business-stakeholder requirements into <b>user stories, acceptance criteria, and functional specifications</b>, documenting data-mapping rules and end-to-end business process flows including operational edge cases and system dependencies. Implementation effort down <b>30%</b> per brand post go-live.</li>
-            <li>Architected a Salesforce Sales &amp; Support platform using <b>Einstein AI, automated Flows, Apex, and Lightning Web Components</b>, with brand modeled as a data dimension so onboarding a new brand became configuration rather than a project. Delivered <b>+20% lead conversion</b> with First Contact Resolution (FCR) sustained above 70%.</li>
-            <li>Performed <b>integration testing and release-readiness validation across 10+ mission-critical CRS APIs</b>, building and executing Postman collections against Swagger/OpenAPI specifications, inspecting request and response payloads, and verifying system-to-system communication. Reduced API-related support tickets <b>30%</b>.</li>
-            <li>Defined <b>User Acceptance Testing (UAT) criteria</b> and executed <b>partner certification and regression cycles</b> against CRS sandbox and staging environments, guiding enterprise clients through validation and documenting pass/fail results for sign-off.</li>
-            <li>Wrote <b>SQL queries and joins to audit reservation and booking data</b> across database tables, verifying payload accuracy and data integrity, investigating client-reported integration issues and data discrepancies, identifying root causes, and routing them to engineering.</li>
-            <li>Supported delivery of enterprise reservation data products on <b>AWS (Kinesis, Glue, Athena)</b> for near-real-time booking visibility, and contributed to performance validation of a <b>DynamoDB Accelerator (DAX)</b> rollout against contractual latency SLAs.</li>
-            <li>Monitored <b>integration SLAs</b> for uptime, response time, and error rates, escalating breaches with root cause narrowed down; partnered with Product Managers and engineering leads on <b>backlog prioritization and sprint planning</b> in an Agile/Scrum environment. GenAI-assisted reporting cut program review cycles <b>20%</b>.</li>
-          </ul>
-          <p class="tools"><span>Tools</span> Salesforce (Sales &amp; Service Cloud, Apex, LWC, Flows, Einstein) · Postman · Swagger/OpenAPI · SQL · AWS Kinesis, Glue, Athena, DynamoDB · Jira · Confluence · Agile/Scrum</p>
-        </div>
-      </div>
-
-      <div class="job rv">
-        <div class="when"><b>2023</b>Jan – May 2023</div>
-        <div>
-          <h3>Financial Business Analyst</h3>
-          <div class="co">CG Infinity · Plano, TX</div>
-          <ul>
-            <li>Delivered <b>GenAI-augmented market insights and financial trend analysis</b> using Python, Alteryx, and LLM-assisted summarization for banking and financial-services stakeholders, driving an <b>8% profit increase</b> and launching two strategic initiatives.</li>
-            <li>Built <b>AI-assisted forecasting models in Power BI</b> on Snowflake with advanced DAX measures and Power Query transformations, reducing manual analysis time <b>35%</b> and surfacing executive insights <b>2× faster</b>.</li>
-            <li>Engineered optimized <b>Snowflake data pipelines with automated data-quality checks</b>, improving query performance and retrieval speed <b>30%</b> and enabling real-time financial reporting.</li>
-            <li>Developed <b>predictive financial risk models</b> using Python regression and scenario analysis, contributing to a <b>10% reduction in risk exposure</b> and supporting evidence-based executive decision-making.</li>
-            <li>Gathered requirements from business stakeholders and translated them into <b>data models, KPI definitions, and dashboard specifications</b> reviewed and signed off before build.</li>
-            <li>Built <b>Power Automate</b> workflows for recurring operational tasks, including automated retrieval and storage of <b>200+ documents</b> that had previously been handled by hand.</li>
-          </ul>
-          <p class="tools"><span>Tools</span> Python · SQL · Snowflake · Power BI (DAX, Power Query) · Power Automate · Alteryx · Excel · LLM summarization</p>
-        </div>
-      </div>
-
-      <div class="job rv">
-        <div class="when"><b>2019 to 2021</b>Sep 2019 – Dec 2021</div>
-        <div>
-          <h3>Systems Engineer · Salesforce Business Analyst</h3>
-          <div class="co">Infosys Limited · Bangalore, India · client: Daimler AG (Mercedes-Benz) · OneCRM for the European market</div>
-          <ul>
-            <li>Led <b>Salesforce re-architecture for Daimler AG (Mercedes-Benz)</b> using Apex and Lightning Web Components (LWC) across the European automotive retail and wholesale programme, reducing manual data entry <b>20%</b> and improving data accuracy <b>15%</b>.</li>
-            <li>Built scalable <b>LWC components and declarative Flows aligned to the Salesforce Well-Architected Framework</b>, eliminating data duplication <b>25%</b> and accelerating cross-team workflows.</li>
-            <li>Collaborated across <b>five cross-functional teams</b> (business, IICS, testing, rollout, support), reviewing and improving <b>80+ CRM-centric software designs</b> and resolving <b>40+ client stories</b> to keep production rollouts above a <b>95% success rate</b>.</li>
-            <li>Developed and deployed <b>10+ workflows, Flows, and process builders</b>, and redesigned the partner community site for <b>200+ distinct audience types</b>.</li>
-            <li>Established <b>CI/CD pipelines with GitHub Actions, Bitbucket, and Jenkins</b> including automated test coverage, achieving <b>95% defect-free deployments</b> and reducing post-release issues <b>30%</b>.</li>
-            <li>Led <b>full-cycle User Acceptance Testing (UAT), onboarding, and hypercare support</b> across five cross-functional sub-teams, achieving <b>90% CSAT</b> and cutting average issue resolution time <b>40%</b> through a structured knowledge base and triage workflow.</li>
-            <li>Supported <b>data migration and sandbox-to-production release management</b>, resolving complex migration requirements between developer, testing, and staging environments.</li>
-            <li>Designed real-time <b>Salesforce and Tableau dashboards</b> surfacing KPIs to senior leadership, directly contributing to a <b>23% increase in Sales &amp; Marketing revenue</b>.</li>
-          </ul>
-          <p class="tools"><span>Tools</span> Salesforce (Apex, LWC, Flows, Process Builder) · GitHub Actions · Bitbucket · Jenkins · Tableau · Jira · Confluence · Agile/Scrum</p>
-        </div>
-      </div>
-
-      <div class="job rv">
-        <div class="when"><b>2019</b>Jun – Aug 2019</div>
-        <div>
-          <h3>Sports Analyst</h3>
-          <div class="co">Hudl · Mumbai, India</div>
-          <ul>
-            <li>Built and maintained performance databases for high-school and youth teams, and produced detailed video breakdowns across basketball, soccer, volleyball, and American football.</li>
-            <li>Ran quality checks on final analysis reports, an early version of the same instinct that later became SQL data audits and written pass/fail certification.</li>
-          </ul>
-          <p class="tools"><span>Tools</span> Video analysis · Database management · QA reporting</p>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
 
 <section id="work">
   <div class="page row">
-    <div class="rail"><span class="num">03</span><span class="lbl">Case studies</span></div>
+    <div class="rail"><span class="num">02</span><span class="lbl">Case studies</span></div>
     <div>
       <h2 class="rv">Three pieces of work, in detail.</h2>
       <div class="cases rv">
@@ -418,92 +395,148 @@
   </div>
 </section>
 
+
 <section id="projects">
   <div class="page row">
-    <div class="rail"><span class="num">04</span><span class="lbl">Building</span></div>
+    <div class="rail"><span class="num">03</span><span class="lbl">Shipped</span></div>
     <div>
-      <h2 class="rv">What I'm building.</h2>
-      <p class="rv lead-p">An AI agent that reads a Salesforce org's metadata and produces the Well-Architected assessment consultancies bill five figures for. It's the answer I'm working out to a question I keep hitting at work: what does agentic AI look like inside a governed enterprise platform?</p>
-
-      <div class="feat rv">
-        <div class="feat-top">
-          <div>
-            <span class="feat-k">Personal project · Phase 1 of 5</span>
-            <h3>Smart City Travel Planner</h3>
-          </div>
-          <a class="feat-repo" href="https://github.com/PakshalShah30/smart-city-travel-planner" target="_blank" rel="noopener">github.com/PakshalShah30/smart-city-travel-planner ↗</a>
-        </div>
-        <p>Give it a city, a starting point, and a time budget; it returns a routed day plan through real places, using real street-network travel times, that gets you back where you started before the time runs out. Picking a day out is not a sorting problem: every attraction has a location, a visit duration, an opening window, and a value to a particular person, and choosing the best subset <em>and</em> the best order is the Orienteering Problem, which is NP-hard.</p>
-        <p>It is also a deliberate rebuild of my own 2018 university project of the same name. That version specified three itinerary modes, route optimization, ratings, and opening-hours awareness, and shipped a two-column SQL lookup over four rows of placeholder data. This repository is the honest version of that specification, and it tracks the gap on purpose.</p>
-        <div class="feat-stack"><span>Next.js 16</span><span>TypeScript</span><span>Postgres + PostGIS</span><span>Drizzle</span><span>Vitest</span><span>OSM / OSRM</span></div>
-
-        <div class="prog">
-          <div class="prog-head"><span>Build progress</span><b>Phase 1 of 5</b></div>
-          <div class="prog-bar"><i style="width:33%"></i></div>
-          <ul class="prog-list">
-            <li class="done">Phase 0: scaffold, seven-table data model, PostGIS geography columns, CI green</li>
-            <li class="done">Phase 1: greedy insertion solver, geo primitives, opening-hours parsing, Mumbai seed data, planner UI wired to the solver</li>
-            <li class="now">Phase 2: OpenStreetMap ingestion and OSRM travel-time matrices across two cities</li>
-            <li>Phase 3: 2-opt and Or-opt local search, then a constrained solver with time windows, each benchmarked against the last</li>
-            <li>Phases 4 and 5: map surface, accounts, share links, end-to-end tests, launch</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="feat feat-2 rv">
-        <div class="feat-top">
-          <div>
-            <span class="feat-k">Personal project · early, paused</span>
-            <h3>Trowel for Salesforce</h3>
-          </div>
-          <a class="feat-repo" href="https://github.com/PakshalShah30/trowel-for-salesforce" target="_blank" rel="noopener">github.com/PakshalShah30/trowel-for-salesforce ↗</a>
-        </div>
-        <p>An AI agent that reads a Salesforce org's metadata and produces the kind of Well-Architected assessment consultancies bill five figures for: dead automation, conflicting triggers, permission sprawl, and a prioritized remediation roadmap. The design principle is that findings are detected deterministically by dependency-graph queries, and the language model explains and prioritizes them but never discovers them, because a hallucinated finding would destroy the product's whole premise.</p>
-        <p>Currently early and paused while the travel planner takes priority. The scaffold, retrieval pipeline, and a deliberately seeded test org are in place; the parser, dependency graph, and eval suite are not yet written. Listed here because the architecture argument is worth reading, not because it is finished.</p>
-        <div class="feat-stack"><span>Python</span><span>Claude API</span><span>Salesforce Metadata API</span><span>networkx</span><span>SQLite</span></div>
-
-        <div class="prog">
-          <div class="prog-head"><span>Build progress</span><b>Foundations</b></div>
-          <div class="prog-bar"><i style="width:15%"></i></div>
-          <ul class="prog-list">
-            <li class="done">Metadata retrieval pipeline against a live Developer Edition org</li>
-            <li class="done">Test org seeded with deliberate tech debt: dead Flows, a trigger and Flow competing for one field, unused fields, an over-permissioned permission set</li>
-            <li>Parser and dependency graph, then the first deterministic detectors</li>
-            <li>Hybrid retrieval, golden-dataset eval gate, agent loop, Well-Architected report</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="shipped rv">
-        <h4>Also shipped</h4>
-        <div class="ship-grid">
-
-          <a class="ship" href="https://github.com/PakshalShah30/flowlint" target="_blank" rel="noopener">
+      <h2 class="rv">Finished, tested, and open to read.</h2>
+      <p class="rv lead-p">Three tools that came out of problems I kept meeting at work. The code and tests for each one are public.</p>
+      <!--
+        ADDING A PICTURE OR VIDEO
+        1. Put the file in media/<project>/  (videos: .mp4 or .webm, pictures: .jpg, .png or .webp, ideally 1200 x 750)
+        2. Add one line to that project's list:  <li><a href="media/<project>/<file>">Short caption</a></li>
+        The first line shows first. For a video, a .jpg with the same name is used as its cover, so scan.mp4 uses scan.jpg.
+      -->
+      <div class="ships">
+          <article class="ship rv">
+            <ul class="shots">
+              <li><a href="media/flowlint/scan.mp4">Scanning a folder of Flows</a></li>
+            </ul>
+            <div class="ship-text">
             <span class="ship-cat">Salesforce · developer tooling</span>
             <h3>FlowLint</h3>
             <p>Static analysis for Salesforce Flow metadata: five rules that catch missing fault paths, hardcoded record IDs, recursion risk, dead automation, and two Flows fighting over the same field. Exits non-zero so it can gate a pull request.</p>
             <span class="ship-meta">Python · ElementTree · pytest · GitHub Actions</span>
-            <span class="ship-link">View repository ↗</span>
-          </a>
+            <a class="ship-link" href="https://github.com/PakshalShah30/flowlint" target="_blank" rel="noopener">View repository ↗</a>
+            </div>
+          </article>
 
-          <a class="ship" href="https://github.com/PakshalShah30/crs-certification-harness" target="_blank" rel="noopener">
+          <article class="ship rv">
+            <ul class="shots">
+              <li><a href="media/crs-certification-harness/run.mp4">A certification run</a></li>
+              <li><a href="media/crs-certification-harness/report.jpg">The report, catching three planted defects</a></li>
+            </ul>
+            <div class="ship-text">
             <span class="ship-cat">APIs · integration testing</span>
             <h3>CRS Certification Harness</h3>
             <p>Partner certification for reservation APIs as one command: a mock CRS with deliberately planted defects, an OpenAPI contract, a Postman collection run by Newman, and an audit-ready pass/fail sign-off document generated from the results.</p>
             <span class="ship-meta">FastAPI · Postman/Newman · OpenAPI · pytest</span>
-            <span class="ship-link">View repository ↗</span>
-          </a>
+            <a class="ship-link" href="https://github.com/PakshalShah30/crs-certification-harness" target="_blank" rel="noopener">View repository ↗</a>
+            </div>
+          </article>
 
-          <a class="ship" href="https://github.com/PakshalShah30/sla-sentinel" target="_blank" rel="noopener">
+          <article class="ship rv">
+            <ul class="shots">
+              <li><a href="media/sla-sentinel/dashboard.mp4">The dashboard</a></li>
+              <li><a href="media/sla-sentinel/breaches.jpg">Recent breaches</a></li>
+            </ul>
+            <div class="ship-text">
             <span class="ship-cat">Observability · SLA management</span>
             <h3>SLA Sentinel</h3>
             <p>Integration SLA monitoring as a system instead of a spreadsheet: scheduled probes into SQLite, rolling uptime and p95 latency against contractual thresholds, breach alerts with a cooldown, and a dashboard that shows which integration is failing and by how much.</p>
             <span class="ship-meta">FastAPI · SQLite · Chart.js · pytest</span>
-            <span class="ship-link">View repository ↗</span>
-          </a>
+            <a class="ship-link" href="https://github.com/PakshalShah30/sla-sentinel" target="_blank" rel="noopener">View repository ↗</a>
+            </div>
+          </article>
 
         </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="page row">
+    <div class="rail"><span class="num">04</span><span class="lbl">Experience</span></div>
+    <div class="xp">
+
+      <div class="job rv">
+        <div class="when"><b>2023 to Now</b>Aug 2023 – Present</div>
+        <div>
+          <h3>Senior Business Analyst</h3>
+          <div class="co">HotelKey Inc. · Carrollton, TX · promoted from Business Analyst · solution-architecture scope across CRS, Salesforce, and AWS</div>
+          <ul>
+            <li>Primary analytical liaison and client-facing point of contact for <b>9+ enterprise hotel brands</b> (Hilton, IHG, BWH Hotels) on a hospitality SaaS platform serving 4,000+ properties, leading discovery sessions, managing stakeholder expectations, and owning the requirements lifecycle end to end.</li>
+            <li>Translated client and business-stakeholder requirements into <b>user stories, acceptance criteria, and functional specifications</b>, documenting data-mapping rules and end-to-end business process flows including operational edge cases and system dependencies. Implementation effort down <b>30%</b> per brand post go-live.</li>
+            <li>Architected a Salesforce Sales &amp; Support platform using <b>Einstein AI, automated Flows, Apex, and Lightning Web Components</b>, with brand modeled as a data dimension so onboarding a new brand became configuration rather than a project. Delivered <b>+20% lead conversion</b> with First Contact Resolution (FCR) sustained above 70%.</li>
+          </ul>
+          <div class="fold" id="more-1"><ul>
+            <li>Performed <b>integration testing and release-readiness validation across 10+ mission-critical CRS APIs</b>, building and executing Postman collections against Swagger/OpenAPI specifications, inspecting request and response payloads, and verifying system-to-system communication. Reduced API-related support tickets <b>30%</b>.</li>
+            <li>Defined <b>User Acceptance Testing (UAT) criteria</b> and executed <b>partner certification and regression cycles</b> against CRS sandbox and staging environments, guiding enterprise clients through validation and documenting pass/fail results for sign-off.</li>
+            <li>Wrote <b>SQL queries and joins to audit reservation and booking data</b> across database tables, verifying payload accuracy and data integrity, investigating client-reported integration issues and data discrepancies, identifying root causes, and routing them to engineering.</li>
+            <li>Supported delivery of enterprise reservation data products on <b>AWS (Kinesis, Glue, Athena)</b> for near-real-time booking visibility, and contributed to performance validation of a <b>DynamoDB Accelerator (DAX)</b> rollout against contractual latency SLAs.</li>
+            <li>Monitored <b>integration SLAs</b> for uptime, response time, and error rates, escalating breaches with root cause narrowed down; partnered with Product Managers and engineering leads on <b>backlog prioritization and sprint planning</b> in an Agile/Scrum environment. GenAI-assisted reporting cut program review cycles <b>20%</b>.</li>
+          </ul></div>
+          <button class="more" type="button" aria-expanded="false" aria-controls="more-1" data-n="5" hidden></button>
+          <p class="tools"><span>Tools</span> Salesforce (Sales &amp; Service Cloud, Apex, LWC, Flows, Einstein) · Postman · Swagger/OpenAPI · SQL · AWS Kinesis, Glue, Athena, DynamoDB · Jira · Confluence · Agile/Scrum</p>
+        </div>
       </div>
+
+      <div class="job rv">
+        <div class="when"><b>2023</b>Jan – May 2023</div>
+        <div>
+          <h3>Financial Business Analyst</h3>
+          <div class="co">CG Infinity · Plano, TX</div>
+          <ul>
+            <li>Delivered <b>GenAI-augmented market insights and financial trend analysis</b> using Python, Alteryx, and LLM-assisted summarization for banking and financial-services stakeholders, driving an <b>8% profit increase</b> and launching two strategic initiatives.</li>
+            <li>Built <b>AI-assisted forecasting models in Power BI</b> on Snowflake with advanced DAX measures and Power Query transformations, reducing manual analysis time <b>35%</b> and surfacing executive insights <b>2× faster</b>.</li>
+            <li>Engineered optimized <b>Snowflake data pipelines with automated data-quality checks</b>, improving query performance and retrieval speed <b>30%</b> and enabling real-time financial reporting.</li>
+          </ul>
+          <div class="fold" id="more-2"><ul>
+            <li>Developed <b>predictive financial risk models</b> using Python regression and scenario analysis, contributing to a <b>10% reduction in risk exposure</b> and supporting evidence-based executive decision-making.</li>
+            <li>Gathered requirements from business stakeholders and translated them into <b>data models, KPI definitions, and dashboard specifications</b> reviewed and signed off before build.</li>
+            <li>Built <b>Power Automate</b> workflows for recurring operational tasks, including automated retrieval and storage of <b>200+ documents</b> that had previously been handled by hand.</li>
+          </ul></div>
+          <button class="more" type="button" aria-expanded="false" aria-controls="more-2" data-n="3" hidden></button>
+          <p class="tools"><span>Tools</span> Python · SQL · Snowflake · Power BI (DAX, Power Query) · Power Automate · Alteryx · Excel · LLM summarization</p>
+        </div>
+      </div>
+
+      <div class="job rv">
+        <div class="when"><b>2019 to 2021</b>Sep 2019 – Dec 2021</div>
+        <div>
+          <h3>Systems Engineer · Salesforce Business Analyst</h3>
+          <div class="co">Infosys Limited · Bangalore, India · client: Daimler AG (Mercedes-Benz) · OneCRM for the European market</div>
+          <ul>
+            <li>Led <b>Salesforce re-architecture for Daimler AG (Mercedes-Benz)</b> using Apex and Lightning Web Components (LWC) across the European automotive retail and wholesale programme, reducing manual data entry <b>20%</b> and improving data accuracy <b>15%</b>.</li>
+            <li>Built scalable <b>LWC components and declarative Flows aligned to the Salesforce Well-Architected Framework</b>, eliminating data duplication <b>25%</b> and accelerating cross-team workflows.</li>
+            <li>Collaborated across <b>five cross-functional teams</b> (business, IICS, testing, rollout, support), reviewing and improving <b>80+ CRM-centric software designs</b> and resolving <b>40+ client stories</b> to keep production rollouts above a <b>95% success rate</b>.</li>
+          </ul>
+          <div class="fold" id="more-3"><ul>
+            <li>Developed and deployed <b>10+ workflows, Flows, and process builders</b>, and redesigned the partner community site for <b>200+ distinct audience types</b>.</li>
+            <li>Established <b>CI/CD pipelines with GitHub Actions, Bitbucket, and Jenkins</b> including automated test coverage, achieving <b>95% defect-free deployments</b> and reducing post-release issues <b>30%</b>.</li>
+            <li>Led <b>full-cycle User Acceptance Testing (UAT), onboarding, and hypercare support</b> across five cross-functional sub-teams, achieving <b>90% CSAT</b> and cutting average issue resolution time <b>40%</b> through a structured knowledge base and triage workflow.</li>
+            <li>Supported <b>data migration and sandbox-to-production release management</b>, resolving complex migration requirements between developer, testing, and staging environments.</li>
+            <li>Designed real-time <b>Salesforce and Tableau dashboards</b> surfacing KPIs to senior leadership, directly contributing to a <b>23% increase in Sales &amp; Marketing revenue</b>.</li>
+          </ul></div>
+          <button class="more" type="button" aria-expanded="false" aria-controls="more-3" data-n="5" hidden></button>
+          <p class="tools"><span>Tools</span> Salesforce (Apex, LWC, Flows, Process Builder) · GitHub Actions · Bitbucket · Jenkins · Tableau · Jira · Confluence · Agile/Scrum</p>
+        </div>
+      </div>
+
+      <div class="job rv">
+        <div class="when"><b>2019</b>Jun – Aug 2019</div>
+        <div>
+          <h3>Sports Analyst</h3>
+          <div class="co">Hudl · Mumbai, India</div>
+          <ul>
+            <li>Built and maintained performance databases for high-school and youth teams, and produced detailed video breakdowns across basketball, soccer, volleyball, and American football.</li>
+            <li>Ran quality checks on final analysis reports, an early version of the same instinct that later became SQL data audits and written pass/fail certification.</li>
+          </ul>
+          <p class="tools"><span>Tools</span> Video analysis · Database management · QA reporting</p>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -584,6 +617,8 @@
 </footer>
 
 <script>
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   // Refresh always starts at the top; in-page links scroll without leaving a hash in the URL
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   document.querySelectorAll('a[href^="#"]').forEach(a => {
@@ -591,7 +626,7 @@
       const t = document.querySelector(a.getAttribute('href'));
       if (!t) return;
       e.preventDefault();
-      t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      t.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
       history.replaceState(null, '', location.pathname);
     });
   });
@@ -606,10 +641,104 @@
   // Last-updated from file modification date (falls back to the hardcoded month)
   try { const d = new Date(document.lastModified); if (!isNaN(d)) document.getElementById('upd').textContent = d.toLocaleDateString('en-US', { month: 'long', year: 'numeric' }); } catch (e) {}
 
-  // Scroll reveal
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .1 });
+  // Scroll reveal: cards arrive one after another
+  const settle = el => {
+    el.classList.add('on');
+    if (calm || !el.animate) return;
+    el.querySelectorAll('.case,.cred,.how-item').forEach((c, i) => c.animate(
+      [{ opacity: 0, translate: '0 14px' }, { opacity: 1, translate: '0 0' }],
+      { duration: 650, delay: i * 80, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'backwards' }));
+  };
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { settle(e.target); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
   document.querySelectorAll('.rv').forEach(el => io.observe(el));
 
+  // Longer roles open in place
+  document.querySelectorAll('.more').forEach(b => {
+    const box = document.getElementById(b.getAttribute('aria-controls'));
+    const label = open => { b.innerHTML = '<span>' + (open ? 'Show less' : 'Show ' + b.dataset.n + ' more') + '</span>'; };
+    b.hidden = false; label(false);
+    b.addEventListener('click', () => {
+      const open = box.classList.toggle('open');
+      b.setAttribute('aria-expanded', open); label(open);
+    });
+  });
+
+  // Shipped work: each list of links becomes a small viewer
+  const viewer = document.createElement('dialog');
+  viewer.className = 'viewer';
+  viewer.innerHTML = '<span></span><div><p></p><button type="button">Close</button></div>';
+  document.body.append(viewer);
+  viewer.addEventListener('click', e => { if (e.target === viewer || e.target.tagName === 'BUTTON') viewer.close(); });
+  viewer.addEventListener('close', () => viewer.firstChild.replaceChildren());
+  const make = (shot, big) => {
+    const el = document.createElement(shot.video ? 'video' : 'img');
+    if (shot.video) {
+      Object.assign(el, { muted: true, loop: true, playsInline: true, preload: big ? 'auto' : 'none', poster: shot.src.replace(/\.\w+$/, '.jpg'), controls: !!big });
+      el.setAttribute('aria-label', shot.text);
+    } else { el.alt = shot.text; if (!big) el.loading = 'lazy'; }
+    el.src = shot.src;
+    return el;
+  };
+  document.querySelectorAll('.shots').forEach(list => {
+    const shots = [...list.querySelectorAll('a')].map(a => ({ src: a.getAttribute('href'), text: a.textContent.trim(), video: /\.(mp4|webm)$/i.test(a.getAttribute('href')) }));
+    if (!shots.length) return;
+    const box = document.createElement('div'), stage = document.createElement('div'), row = document.createElement('div');
+    const open = document.createElement('button'), play = document.createElement('button');
+    stage.className = 'stage'; row.className = 'shot-bar'; open.className = 'open'; play.className = 'play';
+    open.type = play.type = 'button';
+    let at = 0, near = false, paused = calm;
+    const media = shots.map(x => make(x));
+    const tabs = shots.map((x, i) => {
+      const b = document.createElement('button'), t = document.createElement('span');
+      b.type = 'button'; t.textContent = x.text; b.append(t);
+      b.addEventListener('click', () => { at = i; draw(); });
+      return b;
+    });
+    const draw = () => {
+      media.forEach((m, i) => {
+        m.classList.toggle('show', i === at);
+        tabs[i].setAttribute('aria-pressed', i === at);
+        if (!shots[i].video) return;
+        if (i === at && near && !paused && !viewer.open) m.play().catch(() => {}); else m.pause();
+      });
+      play.hidden = !shots[at].video;
+      play.textContent = paused ? 'Play' : 'Pause';
+      open.setAttribute('aria-label', 'Enlarge: ' + shots[at].text);
+    };
+    play.addEventListener('click', () => { paused = !paused; draw(); });
+    open.addEventListener('click', () => {
+      const m = make(shots[at], true);
+      viewer.firstChild.replaceChildren(m);
+      viewer.querySelector('p').textContent = shots[at].text;
+      viewer.setAttribute('aria-label', shots[at].text);
+      viewer.showModal(); draw();
+      if (shots[at].video) { m.currentTime = media[at].currentTime; if (!calm) m.play().catch(() => {}); }
+    });
+    viewer.addEventListener('close', draw);
+    stage.append(...media, open); row.append(...tabs, play); box.append(stage, row);
+    list.replaceWith(box);
+    new IntersectionObserver(es => { near = es[es.length - 1].isIntersecting; draw(); }, { threshold: .35 }).observe(stage);
+    draw();
+  });
+
+  // Reading progress and current section
+  const bar = document.querySelector('nav'), strip = document.querySelector('.links');
+  const marks = [...strip.querySelectorAll('a')].map(a => [a, document.querySelector(a.getAttribute('href'))]);
+  let queued = false, current;
+  const track = () => {
+    queued = false;
+    const max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.setProperty('--read', max > 0 ? Math.min(1, scrollY / max) : 0);
+    let hit = marks.filter(([, t]) => t.getBoundingClientRect().top < innerHeight * .4).pop();
+    if (max - scrollY < 4) hit = marks[marks.length - 1];
+    const link = hit && hit[0];
+    if (link === current) return;
+    current = link;
+    marks.forEach(([a]) => a === link ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    if (link && strip.scrollWidth > strip.clientWidth) strip.scrollTo({ left: link.offsetLeft - 24, behavior: calm ? 'auto' : 'smooth' });
+  };
+  const ask = () => { if (!queued) { queued = true; requestAnimationFrame(track); } };
+  addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); track();
 </script>
 </body>
 </html>
